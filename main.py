@@ -1,0 +1,2 @@
+print("Python başarıyla kuruldu");
+

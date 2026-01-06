@@ -1,0 +1,12 @@
+ollama run llama3 
+venv\Scripts\activate
+behave -f allure_behave.formatter:AllureFormatter -o reports/allure-results --tags=@test --no-capture
+allure serve reports/allure-results
+python -m venv venv
+git init 
+
+3️⃣ VENV’Yİ AKTİF ET
+venv\Scripts\activate
+
+4️⃣ GEREKLİ PAKETLERİ TEKRAR KUR
+pip install behave allure-behave selenium
