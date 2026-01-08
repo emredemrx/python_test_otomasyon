@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual Environment (Sanal ortam - bu klasör her makinede yeniden oluşturulur)
+venv/
+.venv/
+env/
+
+# IDE ve Editor ayarları
+.idea/
+*.swp
+*.swo
+
+# Test raporları (opsiyonel - bunları GitHub'a yüklemek istemeyebilirsiniz)
+# reports/
+
+# Ortam değişkenleri (şifreler ve API anahtarları için)
+.env
+*.env
+
+# Log dosyaları
+*.log
+
+# OS dosyaları
+.DS_Store
+Thumbs.db
+
+# Selenium/Chrome driver geçici dosyalar
+chromedriver.log
+geckodriver.log
