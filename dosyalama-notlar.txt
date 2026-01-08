@@ -10,3 +10,60 @@ venv\Scripts\activate
 
 4️⃣ GEREKLİ PAKETLERİ TEKRAR KUR
 pip install behave allure-behave selenium
+
+
+
+-----------------
+
+. Yeni Branch Açma
+Yeni bir dal oluşturmak için şu komutu kullanırsın:
+
+Bash
+
+git branch branch_adi
+Bu komut sadece dalı oluşturur, sizi o dala geçirmez.
+
+2. Branşlar Arası Geçiş Yapma
+Mevcut bir daldan diğerine geçmek için:
+
+Bash
+
+git checkout branch_adi
+(Modern Git versiyonlarında git switch branch_adi komutu da aynı işi yapar ve daha kolay hatırlanır.)
+
+3. Tek Komutla Yeni Branch Açma ve Geçiş Yapma
+En çok kullanılan yöntem budur. Hem yeni bir dal oluşturur hem de anında o dala geçer:
+
+Bash
+
+git checkout -b yeni_branch_adi
+Diğer Faydalı Branch Komutları
+Dalları Listeleme: Bilgisayarındaki tüm dalları görmek ve hangisinde olduğunu anlamak için:
+
+Bash
+
+git branch
+Branch Silme: İşin bittiği bir dalı silmek için (Başka bir daldayken yapmalısın):
+
+Bash
+
+git branch -d branch_adi
+Branch İsmini Değiştirme: Şu an bulunduğun dalın adını değiştirmek istersen:
+
+Bash
+
+--->git branch -M yeni_isim
+Örnek Senaryo:
+Diyelim ki bir "login" özelliği geliştireceksin:
+
+--->git checkout -b login-ekrani (Dal açtın ve geçtin)
+Kodlarını yazdın, git add ve git commit yaptın.
+---> git checkout main (Ana dala geri döndün)
+---> git merge login-ekrani (Yaptığın işleri ana dalla birleştirdin)
+
+
+
+Dosyaların Commit Edildiğinden Emin Olun
+Git, içinde en az bir commit olmayan bir dalı boş kabul eder ve gönderemez.
+--- git add .
+--- git commit -m "ilk commit"
