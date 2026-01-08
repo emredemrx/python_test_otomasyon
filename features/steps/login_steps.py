@@ -26,6 +26,9 @@ def user_clicks_on_the_login_button(context):
     login_page = LoginPage(context.driver)
     login_page.click_login_button()
 
+
+
+
 @then('User should be redirected to the homepage')
 def user_should_be_redirected_to_the_homepage(context):
     login_page = LoginPage(context.driver) 
