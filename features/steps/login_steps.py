@@ -64,7 +64,7 @@ def remove_the_product_from_the_cart(context):
 def the_shopping_cart_icon_should_not_display_any_item(context):
     login_page = LoginPage(context.driver)
     assert WebDriverWait(context.driver, 10).until(
-        EC.visibility_of_element_located(login_page.SHOPPING_CART_BADGE)
+        EC.invisibility_of_element_located(login_page.SHOPPING_CART_BADGE)
     ), "The first item could not be removed from the cart, or the number of items in the cart could not be changed."
 
 @then('The remove button should be changed to add')
